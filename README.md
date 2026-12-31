@@ -1,4 +1,3 @@
-
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/19110/badge)](https://www.bestpractices.dev/projects/19110)
 
 # semver-bump
