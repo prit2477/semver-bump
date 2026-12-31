@@ -1,3 +1,5 @@
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/null/badge)](https://www.bestpractices.dev/projects/null)
+
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/19110/badge)](https://www.bestpractices.dev/projects/19110)
 
 # semver-bump
